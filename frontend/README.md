@@ -1,0 +1,1 @@
+Frontend for MERN Auth Mail. Run `npm install` and `npm start` in frontend folder.
